@@ -45,7 +45,7 @@ services:
       MONGO_INITDB_DATABASE: testing
 
   mysql-v8:
-    image: mysql:8.0
+    image: mysql:26.10
     restart: 'on-failure:3'
     container_name: dev-v8
     ports:
